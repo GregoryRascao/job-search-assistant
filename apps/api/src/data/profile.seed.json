@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "fullName": "Profil de démonstration",
+    "contact": {
+      "email": "demo@example.invalid",
+      "phone": "",
+      "city": "Bruxelles",
+      "country": "Belgique",
+      "linkedinUrl": "",
+      "githubUrl": ""
+    },
+    "summary": "Profil entièrement fictif destiné à illustrer l'application. Remplacez ces informations par votre profil local avant de préparer une candidature.",
+    "targetProfiles": [
+      {
+        "id": "nodejs-backend-medior",
+        "label": "Développeur backend Node.js / TypeScript",
+        "priority": 1,
+        "seniorityTargets": ["medior", "intermediate"],
+        "targetTitles": ["Backend Developer", "Node.js Developer", "TypeScript Developer", "NestJS Developer", "Software Engineer Backend", "Développeur backend", "Développeur Node.js"],
+        "mustHaveSkills": ["Node.js", "TypeScript"],
+        "preferredSkills": ["NestJS", "REST API", "GraphQL", "MongoDB", "SQL", "Docker"],
+        "excludeTitles": ["Senior Staff Engineer", "Principal Engineer", "Engineering Manager"],
+        "notes": "Profil de démonstration uniquement ; adaptez le niveau et les critères à votre expérience."
+      },
+      {
+        "id": "fullstack-medior",
+        "label": "Développeur fullstack TypeScript / React / Node.js",
+        "priority": 2,
+        "seniorityTargets": ["medior", "intermediate"],
+        "targetTitles": ["Full Stack Developer", "Fullstack Developer", "Full Stack Engineer", "Développeur fullstack", "React Developer", "Frontend / Backend Developer"],
+        "mustHaveSkills": ["TypeScript"],
+        "preferredSkills": ["React", "Angular", "Node.js", "NestJS", "REST API", "GraphQL"],
+        "excludeTitles": ["Senior Staff Engineer", "Principal Engineer", "Engineering Manager"],
+        "notes": "Profil de démonstration uniquement ; adaptez les compétences et la séniorité à votre expérience."
+      },
+      {
+        "id": "java-junior-internship",
+        "label": "Développeur Java junior / trainee / internship",
+        "priority": 3,
+        "seniorityTargets": ["junior", "trainee", "internship", "graduate"],
+        "targetTitles": ["Junior Java Developer", "Java Developer Trainee", "Java Intern", "Junior Backend Developer Java", "Spring Boot Developer Junior", "Développeur Java junior", "Stage développeur Java", "Java Graduate Developer"],
+        "mustHaveSkills": [],
+        "preferredSkills": ["Java", "Spring Boot", "REST API", "SQL", "Object-Oriented Programming", "Testing"],
+        "excludeTitles": ["Senior Java Developer", "Lead Java Engineer", "Principal Engineer"],
+        "notes": "Cible d'exemple ; renseignez uniquement les formations et compétences qui vous correspondent."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Node.js",
+        "category": "runtime",
+        "evidenceType": "professional_experience",
+        "evidence": ["Expérience fictive de démonstration"],
+        "level": "medior_self_assessed",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "TypeScript",
+        "category": "language",
+        "evidenceType": "professional_experience",
+        "evidence": ["Expérience fictive de démonstration"],
+        "level": "medior_self_assessed",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "NestJS",
+        "category": "framework",
+        "evidenceType": "professional_experience",
+        "evidence": ["Expérience fictive de démonstration"],
+        "level": "medior_self_assessed",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "MongoDB",
+        "category": "database",
+        "evidenceType": "professional_experience",
+        "evidence": ["Expérience fictive de démonstration"],
+        "level": "medior_self_assessed",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "React",
+        "category": "frontend",
+        "evidenceType": "personal_project",
+        "evidence": ["Projet fictif de démonstration"],
+        "level": "junior_self_assessed",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "Java",
+        "category": "language",
+        "evidenceType": "training",
+        "evidence": ["Formation fictive de démonstration"],
+        "level": "junior_in_training",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      },
+      {
+        "name": "Docker",
+        "category": "devops",
+        "evidenceType": "training",
+        "evidence": ["Formation fictive de démonstration"],
+        "level": "junior_limited_recent_practice",
+        "verified": false,
+        "note": "Valeur d'exemple à remplacer."
+      }
+    ],
+    "experience": [
+      {
+        "id": "example-backend",
+        "title": "Backend Developer (exemple fictif)",
+        "company": "Entreprise Exemple",
+        "startDate": "2022-01",
+        "endDate": "2024-12",
+        "location": "Bruxelles",
+        "domain": "Application web de démonstration",
+        "responsibilities": [
+          "Exemple fictif : développement et maintenance de services backend.",
+          "Exemple fictif : création d'API GraphQL modulaires et traitement de données structurées.",
+          "Exemple fictif : refactoring du backend, transformation de fichiers JSON et génération de rapports."
+        ],
+        "stack": ["Node.js", "TypeScript", "NestJS", "MongoDB"],
+        "focus": "Expérience fictive ; remplacez ou supprimez cette entrée."
+      }
+    ],
+    "education": [
+      {
+        "id": "example-devops-training",
+        "institution": "Centre de formation fictif",
+        "program": "DevOps Engineer (exemple)",
+        "startDate": "2025",
+        "endDate": "2025",
+        "status": "completed",
+        "topics": ["Docker", "Kubernetes", "Terraform", "Azure", "Monitoring"]
+      }
+    ],
+    "languages": [],
+    "projects": [],
+    "other": {
+      "demoProfile": true,
+      "note": "Toutes les informations de ce profil sont fictives et ne doivent pas être reprises comme des faits."
+    },
+    "jobSearchPreferences": {
+      "location": "Bruxelles",
+      "workMode": ["hybrid"],
+      "employmentTypes": ["permanent"],
+      "searchPriorities": ["Backend Node.js / TypeScript", "Fullstack TypeScript / React", "Java junior"]
+    }
+  },
+  "preferences": {
+    "employmentTypes": ["permanent"],
+    "targetCountry": "Belgique",
+    "baseCity": "Bruxelles",
+    "radiusKm": null,
+    "workModes": ["hybrid"],
+    "languagesRequired": [],
+    "noticePeriod": null,
+    "workAuthorization": "not_recorded",
+    "otherConstraints": []
+  },
+  "dataQuality": {
+    "sourceDocument": null,
+    "lastReviewed": null,
+    "itemsToConfirm": ["Remplacer toutes les informations fictives par des données vérifiées."],
+    "reviewNote": "Profil d'exemple sans lien avec une personne réelle."
+  },
+  "meta": {
+    "source": "Fictional demo data",
+    "verificationPolicy": "Replace all demo values with accurate profile information before use."
+  }
+}

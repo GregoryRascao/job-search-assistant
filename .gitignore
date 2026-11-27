@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+local-private/
+apps/api/data/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.backup*
+.DS_Store
+npm-debug.log*
